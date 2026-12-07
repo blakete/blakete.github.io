@@ -2,7 +2,7 @@
 layout: post
 title: "Two Lenses on Research Contributions"
 date: 2026-05-17
-last_updated: 2026-05-17
+last_updated: 2026-12-06
 author:
 - Blake Edwards
 tags: [research, epistemics, evaluation, science]
@@ -63,3 +63,77 @@ A few examples re-read through the cube:
 - **The replication wave in social psychology (2011–2015)** — Sharpen × Distribution × Dominate. The ladder calls it a 6; the cube shows it propagated *negative* confidence across the field's generative model, which was arguably the highest-leverage contribution of the decade for that community.
 
 The mental model: don't climb toward 1, cover the cube. The healthiest research programs aren't the ones racing up the ladder — they're the ones whose contributions, taken together, fill enough cells that each one makes the others cheaper.
+
+## Lens 3: Did it land?
+
+The ladder and the cube say what *kind* of contribution a paper is.
+Neither says whether the paper succeeds as that kind. PyTorch and a
+weekend of glue code sit in the same cell. This lens is four tests
+that apply to any cell.
+
+1. **Prediction.** Would an expert have confidently predicted the
+   outcome beforehand? If so, the paper reports effort, not knowledge.
+2. **Transfer.** What outlives the artifact? Look for a theorem,
+   technique, interface, dataset or design rule that someone building
+   something *different* would pick up and use.
+3. **Obstacle.** Can the authors name why the straightforward approach
+   fails, and what removes the failure? "It was a lot of work" is not
+   an obstacle.
+4. **Negation.** Would the opposite outcome have been informative? If
+   failure would only have meant "we ran out of time", there was no
+   real question.
+
+A paper does not need to pass all four. It needs to pass the one its
+cell depends on.
+
+### Which test carries which cell
+
+| Affordance | Test that matters most | The question to ask |
+|---|---|---|
+| Dominate | Prediction | Was it open whether the number would move? |
+| Add dimension | Obstacle | Why did the old axes hide this regime? |
+| Trade off | Negation | Would either answer have changed what people do? |
+| Collapse dimension | Transfer | What got cheaper, and for whom? |
+
+### Re-reading the examples
+
+- **AlphaFold** (Dominate): passes Prediction. Few expected a jump of
+  that size on that problem.
+- **Mixture-of-Experts** (Add dimension): passes Obstacle. Dense
+  scaling ties cost to parameter count; routing breaks that tie.
+- **Chinchilla** (Trade off): passes Negation. Either answer about how
+  to split a budget between model size and data would have changed
+  practice.
+- **PyTorch** (Collapse dimension): passes Transfer. Later papers got
+  cheaper to write, and that is the whole case for it.
+- **The replication wave** (Sharpen × Distribution): passes Negation.
+  A replication that could only have confirmed would not have mattered.
+
+### Three warnings
+
+**Conjunctions are not contributions by default.** "First to combine
+A, B and C" earns the Collapse cell only if the properties interact,
+so that having A makes B harder or different. Otherwise it is three
+known things stacked.
+
+**Integration sometimes becomes a finding.** Putting parts together
+can expose what each part hid: a false assumption, an interface
+requirement nobody stated, a guarantee that turns out to be vacuous.
+When that happens the paper has moved from Combine to Sharpen, and
+should be written that way.
+
+**Difficulty is not evidence.** None of the four tests asks how hard
+the work was.
+
+### A one-sentence check
+
+Try to write the contribution in this form:
+
+> It was not known whether …; we show …, because …
+
+If the only honest version is
+
+> It had not been done; we did it.
+
+the paper is in a Combine cell. That is a legitimate place to be, but
+it then owes the reader the Transfer answer: what is cheaper now?
