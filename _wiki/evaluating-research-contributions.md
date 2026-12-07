@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Two Lenses on Research Contributions"
+title: "Three Lenses on Research Contributions"
 date: 2026-05-17
 last_updated: 2026-12-06
 author:
@@ -11,7 +11,7 @@ show_on_wiki: true
 show_on_secret_wiki: false
 ---
 
-Two complementary frameworks for asking "how good is this paper?" The first is the ladder most communities tacitly use. The second is a cube that recovers the contributions the ladder undervalues.
+Three complementary frameworks for asking "how good is this paper?" The first is the ladder most communities tacitly use. The second is a cube that recovers the contributions the ladder undervalues. The third is a set of four tests for whether a paper actually succeeds at the kind of contribution it is.
 
 ## Lens 1: The six-level ladder
 
