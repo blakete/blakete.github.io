@@ -11,9 +11,9 @@ show_on_wiki: true
 show_on_secret_wiki: false
 ---
 
-Long before the internet, algorithms, or engagement metrics, a Jewish preacher from Galilee launched arguably the most successful viral campaign in human history. No advertising budget, no social media, no printing press. Just twelve initial followers, some exceptionally good storytelling, and a message that would still be circulating two thousand years later.
+Okay, the title is deliberately provocative, but in all seriousness, regardless of your theological beliefs, there’s a compelling argument that Jesus was one of the greatest memetic engineers in human history. Viewed through the lens of cultural evolution, the extraordinary reach and longevity of his message are genuinely fascinating.
 
-In the original sense of the word, coined by Richard Dawkins in 1976, a meme is a unit of cultural information that replicates through imitation and communication. Jesus was a master of the medium. He compressed enormous philosophical concepts into bite-sized, counterintuitive phrases. “Love your enemies.” “The last shall be first.” His parables were portable packets of wisdom, designed beautifully for an oral culture. The Parable of the Sower is practically a lecture on memetic propagation itself.
+In the original sense of the word, coined by Richard Dawkins in 1976, a meme is a unit of cultural information that replicates through imitation and communication. Jesus was a master of the medium. He compressed enormous philosophical concepts into bite-sized, counterintuitive phrases. “Love your enemies.” “The last shall be first.” His parables were portable packets of wisdom, beautifully suited to an oral culture. The Parable of the Sower is practically a lecture on memetic propagation itself.
 
 Then came the genius of the distribution model. “Go therefore and make disciples of all nations.” The message contained explicit instructions for its own replication. Every recipient became a potential broadcaster. Even the Roman Empire’s attempt to silence him produced what would become arguably the most recognizable logo in human history.
 
