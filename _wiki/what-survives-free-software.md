@@ -32,7 +32,7 @@ AI makes features cheap to build. It also makes migration, integration, data ext
 
 | Durability | Moat | Why |
 |---|---|---|
-| **Very high** | Network effects, marketplace liquidity (enough buyers and sellers to match quickly) | Code can't conjure up users, buyers, or sellers |
+| **Very high** | Network effects, including marketplace liquidity (enough buyers and sellers to match quickly) | Code can't conjure up users, buyers, or sellers |
 | **Very high** | Exclusive data and contractual rights | Access stays restricted, and AI makes scarce data more useful |
 | **Very high** | Licenses, physical infrastructure | Generated code grants no legal authority and pours no concrete |
 | **High** | Trust, accountability, distribution | More software means more need for someone to blame, and scarcer attention |
