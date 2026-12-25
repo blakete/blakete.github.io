@@ -21,7 +21,14 @@ Whatever is left in the answer is the real moat. The code was never going to be 
 
 AI makes features cheap to build. It also makes migration, integration, data extraction, and retraining cheap, so several classic software moats wear down along with development cost. These are my directional guesses:
 
-<div class="table-scroll" tabindex="0" role="region" aria-label="Moat durability table" markdown="1">
+<style>
+  .moat-table th:nth-child(n+2), .moat-table td:nth-child(n+2) { white-space: normal; }
+  .moat-table th:nth-child(2) { width: 18.4em; min-width: 18.4em; }
+  .moat-table th:nth-child(3) { width: 21.2em; min-width: 21.2em; }
+  .moat-table table { width: min-content; }
+</style>
+
+<div class="table-scroll moat-table" tabindex="0" role="region" aria-label="Moat durability table" markdown="1">
 
 | Durability | Moat | Why |
 |---|---|---|
