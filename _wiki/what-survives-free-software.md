@@ -32,7 +32,7 @@ AI makes features cheap to build. It also makes migration, integration, data ext
 
 | Durability | Moat | Why |
 |---|---|---|
-| **Very high** | Network effects, marketplace liquidity | Code can't conjure up users, buyers, or sellers |
+| **Very high** | Network effects, marketplace liquidity (enough buyers and sellers to match quickly) | Code can't conjure up users, buyers, or sellers |
 | **Very high** | Exclusive data and contractual rights | Access stays restricted, and AI makes scarce data more useful |
 | **Very high** | Licenses, physical infrastructure | Generated code grants no legal authority and pours no concrete |
 | **High** | Trust, accountability, distribution | More software means more need for someone to blame, and scarcer attention |
@@ -77,7 +77,7 @@ A company can keep its usage and still lose its customer relationship, becoming 
 
 ## What I would build
 
-I would look for a business where each new customer leaves behind something the next competitor can't generate: proprietary data, liquidity, trust, a lower unit cost, or a stronger distribution channel. These advantages compound, so even a competitor with identical software starts further behind every year.
+I would look for a business where each new customer leaves behind something the next competitor can't generate: proprietary data, marketplace liquidity, trust, a lower unit cost, or a stronger distribution channel. These advantages compound, so even a competitor with identical software starts further behind every year.
 
 Then I would keep asking the harder version of the opening question:
 
