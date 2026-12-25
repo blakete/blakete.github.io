@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Jesus Was the Greatest Memer of All Time. Change My Mind."
+title: "Jesus Was the Greatest Memer of All Time"
 date: 2026-12-25
 last_updated: 2026-12-25
 author:
