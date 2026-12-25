@@ -195,3 +195,21 @@ body {
   max-width: 360px;
   margin: 0 auto;
 }
+
+// Wide tables: wrap in <div class="table-scroll" markdown="1"> to keep each row
+// on one line and scroll sideways instead of squeezing into the column.
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: $spacing-unit;
+
+  table {
+    width: max-content;
+    min-width: 100%;
+    margin-bottom: 0;
+  }
+
+  th, td {
+    white-space: nowrap;
+  }
+}

@@ -21,6 +21,8 @@ Whatever is left in the answer is the real moat. The code was never going to be 
 
 AI makes features cheap to build. It also makes migration, integration, data extraction, and retraining cheap, so several classic software moats wear down along with development cost. These are my directional guesses:
 
+<div class="table-scroll" tabindex="0" role="region" aria-label="Moat durability table" markdown="1">
+
 | Durability | Moat | Why |
 |---|---|---|
 | **Very high** | Network effects, marketplace liquidity | Code can't conjure up users, buyers, or sellers |
@@ -31,6 +33,8 @@ AI makes features cheap to build. It also makes migration, integration, data ext
 | **Medium** | Switching costs, integrations, workflow lock-in | Agents can do the migration and rebuild the connections |
 | **Low** | Interface, feature breadth, development speed, technical complexity | Everyone has the same tools |
 | **Very low** | Simple automation, generic AI wrappers | Customers build their own, or the model absorbs it |
+
+</div>
 
 The bottom half of the table is mostly things a company *built*. The top half is mostly things it *accumulated* or was *granted*.
 
